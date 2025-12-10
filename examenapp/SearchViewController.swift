@@ -96,8 +96,9 @@ class SearchViewController: UIViewController, UISearchResultsUpdating, UISearchB
         tableView.delegate = self
         tableView.dataSource = self
         
-        // NOTA: Para Storyboard, la celda se registra por su identificador y el nombre de la clase
-        //tableView.register(UINib(nibName: String(describing: MovieCell.self), bundle: nil), forCellReuseIdentifier: MovieCell.identifier)
+        // NOTA: Si MovieCell está en un XIB o si no es la celda prototipo en el Storyboard,
+        // DESCOMENTA esta línea:
+        // tableView.register(UINib(nibName: String(describing: MovieCell.self), bundle: nil), forCellReuseIdentifier: MovieCell.identifier)
         
         // 2. AJUSTE DE CONTENT INSET
         tableView.contentInsetAdjustmentBehavior = .automatic
@@ -199,9 +200,16 @@ class SearchViewController: UIViewController, UISearchResultsUpdating, UISearchB
         
         let selectedMovie = movies[indexPath.row]
         
-        // Navegación a DetailViewController (Se usará Storyboard Segue si se conecta así,
-        // pero aquí se mantiene la instanciación programática para simplificar)
-        let detailVC = DetailViewController()
+        // 💥 CORRECCIÓN DE ERROR: Instanciar desde el Storyboard
+        // Asume que tu DetailViewController está en el Storyboard "Main"
+        guard let detailVC = UIStoryboard(name: "Main", bundle: nil)
+            .instantiateViewController(withIdentifier: "DetailViewControllerIdentifier") as? DetailViewController else {
+                
+            // Si esto falla, el Storyboard ID no está bien configurado
+            showErrorAlert(message: "Error de configuración de la vista de detalle. Asegura que el Storyboard ID sea 'DetailViewControllerIdentifier'.")
+            return
+        }
+        
         detailVC.imdbID = selectedMovie.imdbID
         
         // NOTA: Asegúrate de que DetailViewController exista
