@@ -47,6 +47,13 @@
                                             <rect key="frame" x="0.0" y="0.0" width="393" height="232"/>
                                             <autoresizingMask key="autoresizingMask"/>
                                             <subviews>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="I98-RS-rxm">
+                                                    <rect key="frame" x="184" y="15" width="179" height="31"/>
+                                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
                                                 <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fOu-lx-HMU">
                                                     <rect key="frame" x="20" y="15" width="156" height="202"/>
                                                     <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
@@ -57,17 +64,6 @@
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
-                                                </label>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="I98-RS-rxm">
-                                                    <rect key="frame" x="184" y="15" width="189" height="49"/>
-                                                    <autoresizingMask key="autoresizingMask" flexibleMaxY="YES"/>
-                                                    <accessibility key="accessibilityConfiguration">
-                                                        <accessibilityTraits key="traits" staticText="YES" adjustable="YES"/>
-                                                    </accessibility>
-                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                                    <nil key="textColor"/>
-                                                    <nil key="highlightedColor"/>
-                                                    <size key="shadowOffset" width="0.0" height="-3"/>
                                                 </label>
                                             </subviews>
                                         </tableViewCellContentView>
@@ -105,63 +101,60 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Knu-QW-Rpl">
-                                <rect key="frame" x="16" y="126" width="361" height="357"/>
+                                <rect key="frame" x="16" y="126" width="361" height="398"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
-                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3nM-nf-KpB">
-                                <rect key="frame" x="16" y="509" width="361" height="283"/>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="3nM-nf-KpB">
+                                <rect key="frame" x="16" y="578" width="361" height="206"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <subviews>
-                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="20" translatesAutoresizingMaskIntoConstraints="NO" id="QUS-kl-eee">
-                                        <rect key="frame" x="0.0" y="0.0" width="361" height="343"/>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="QUS-kl-eee">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="166"/>
                                         <subviews>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ly6-vz-rsv">
-                                                <rect key="frame" x="0.0" y="0.0" width="361" height="141.33333333333334"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ly6-vz-rsv">
+                                                <rect key="frame" x="0.0" y="0.0" width="361" height="64.333333333333329"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UIm-x6-7eT">
-                                                <rect key="frame" x="0.0" y="161.33333333333337" width="361" height="20.333333333333343"/>
+                                                <rect key="frame" x="0.0" y="64.333333333333371" width="361" height="20.333333333333329"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MFY-sO-ecC">
-                                                <rect key="frame" x="0.0" y="201.66666666666663" width="361" height="20.333333333333343"/>
+                                                <rect key="frame" x="0.0" y="84.666666666666629" width="361" height="20.333333333333329"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
-                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SZd-yO-onH">
-                                                <rect key="frame" x="0.0" y="242" width="361" height="20.333333333333314"/>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SZd-yO-onH">
+                                                <rect key="frame" x="0.0" y="105" width="361" height="20.333333333333329"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="OBR-gr-eyu">
-                                                <rect key="frame" x="0.0" y="282.33333333333337" width="361" height="20.333333333333314"/>
+                                                <rect key="frame" x="0.0" y="125.33333333333336" width="361" height="20.333333333333329"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fqL-Vl-cmW">
-                                                <rect key="frame" x="0.0" y="322.66666666666663" width="361" height="20.333333333333314"/>
+                                                <rect key="frame" x="0.0" y="145.66666666666663" width="361" height="20.333333333333343"/>
                                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                 <nil key="textColor"/>
                                                 <nil key="highlightedColor"/>
                                             </label>
                                         </subviews>
-                                        <viewLayoutGuide key="safeArea" id="17g-Nx-Bgc"/>
-                                        <keyboardLayoutGuide key="keyboard" id="XS3-Go-KgC"/>
                                     </stackView>
                                 </subviews>
                                 <constraints>
-                                    <constraint firstItem="QUS-kl-eee" firstAttribute="bottom" secondItem="rbb-fg-38Z" secondAttribute="bottom" id="5BS-rF-Iph"/>
-                                    <constraint firstItem="QUS-kl-eee" firstAttribute="width" secondItem="Yvr-Qf-ygA" secondAttribute="width" id="GlG-M1-tRf"/>
-                                    <constraint firstItem="QUS-kl-eee" firstAttribute="trailing" secondItem="rbb-fg-38Z" secondAttribute="trailing" id="S9N-p9-Kh9"/>
-                                    <constraint firstItem="QUS-kl-eee" firstAttribute="top" secondItem="rbb-fg-38Z" secondAttribute="top" id="UvS-Lm-dFW"/>
-                                    <constraint firstItem="QUS-kl-eee" firstAttribute="leading" secondItem="rbb-fg-38Z" secondAttribute="leading" id="WjK-n4-K5m"/>
+                                    <constraint firstItem="Yvr-Qf-ygA" firstAttribute="bottom" secondItem="QUS-kl-eee" secondAttribute="bottom" constant="40" id="0wj-AL-U0W"/>
+                                    <constraint firstItem="QUS-kl-eee" firstAttribute="top" secondItem="Yvr-Qf-ygA" secondAttribute="top" id="Jxg-8M-LtJ"/>
+                                    <constraint firstItem="QUS-kl-eee" firstAttribute="leading" secondItem="Yvr-Qf-ygA" secondAttribute="leading" id="fw5-Kb-Qfg"/>
+                                    <constraint firstItem="Yvr-Qf-ygA" firstAttribute="trailing" secondItem="QUS-kl-eee" secondAttribute="trailing" id="lEX-za-jlW"/>
                                 </constraints>
                                 <viewLayoutGuide key="contentLayoutGuide" id="rbb-fg-38Z"/>
                                 <viewLayoutGuide key="frameLayoutGuide" id="Yvr-Qf-ygA"/>
